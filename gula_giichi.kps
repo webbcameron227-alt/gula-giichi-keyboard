@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Package>
+  <Options><Version>1.0</Version></Options>
+  <Info><Name URL="">Gʌla Giichi</Name><Version URL="">1.0</Version></Info>
+  <Files><File><Name>gula_giichi.js</Name><Description>Gʌla Giichi keyboard</Description><CopyLocation>0</CopyLocation></File></Files>
+  <Keyboards><Keyboard><Name>Gʌla Giichi</Name><ID>gula_giichi</ID><Version>1.0</Version><Languages><Language ID="gul">Gullah</Language></Languages></Keyboard></Keyboards>
+</Package>
