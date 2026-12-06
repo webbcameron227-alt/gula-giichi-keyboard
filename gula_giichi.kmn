@@ -1,6 +1,6 @@
 store(&VERSION) '10.0'
-store(&NAME) 'Gʌla Giichi'
-store(&KEYBOARDVERSION) '1.0'
+store(&NAME) 'Gâla Gichi'
+store(&KEYBOARDVERSION) '1.1'
 store(&TARGETS) 'web'
 store(&LAYOUTFILE) 'gula_giichi.keyman-touch-layout'
 begin Unicode > use(main)
@@ -53,3 +53,10 @@ group(main) using keys
 + [SHIFT K_N] > 'N'
 + [K_M] > 'm'
 + [SHIFT K_M] > 'M'
+
++ [K_E] > 'e'
++ [SHIFT K_E] > 'E'
++ [T_NASAL_E_LOW] > U+025B U+0303
++ [T_NASAL_A_LOW] > U+00E2 U+0303
++ [T_NASAL_E_UP] > U+0190 U+0303
++ [T_NASAL_A_UP] > U+00C2 U+0303

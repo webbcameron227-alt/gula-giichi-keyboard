@@ -9,16 +9,22 @@
             "id": 1,
             "key": [
               {
-                "id": "K_Q",
-                "text": "q"
-              },
-              {
                 "id": "K_W",
                 "text": "w"
               },
               {
-                "id": "U_025B",
-                "text": "ɛ"
+                "id": "K_E",
+                "text": "e",
+                "sk": [
+                  {
+                    "id": "U_025B",
+                    "text": "ɛ"
+                  },
+                  {
+                    "id": "T_NASAL_E_LOW",
+                    "text": "ɛ̃"
+                  }
+                ]
               },
               {
                 "id": "K_R",
@@ -38,7 +44,13 @@
               },
               {
                 "id": "K_I",
-                "text": "i"
+                "text": "i",
+                "sk": [
+                  {
+                    "id": "U_1ECB",
+                    "text": "ị"
+                  }
+                ]
               },
               {
                 "id": "K_O",
@@ -62,8 +74,22 @@
                 "text": "a"
               },
               {
+                "id": "U_00E2",
+                "text": "â",
+                "sk": [
+                  {
+                    "id": "T_NASAL_A_LOW",
+                    "text": "ẫ"
+                  }
+                ]
+              },
+              {
                 "id": "K_S",
                 "text": "s"
+              },
+              {
+                "id": "U_1E63",
+                "text": "ṣ"
               },
               {
                 "id": "K_D",
@@ -114,16 +140,8 @@
                 "text": "ʊ"
               },
               {
-                "id": "U_028C",
-                "text": "ʌ"
-              },
-              {
                 "id": "K_C",
                 "text": "c"
-              },
-              {
-                "id": "K_V",
-                "text": "v"
               },
               {
                 "id": "K_B",
@@ -136,6 +154,10 @@
               {
                 "id": "K_M",
                 "text": "m"
+              },
+              {
+                "id": "U_014B",
+                "text": "ŋ"
               },
               {
                 "id": "K_BKSP",
@@ -163,7 +185,7 @@
               },
               {
                 "id": "K_SPACE",
-                "text": "Gʌla Giichi",
+                "text": "Gâla Gichi",
                 "width": "550",
                 "sp": "0"
               },
@@ -184,19 +206,26 @@
             "id": 1,
             "key": [
               {
-                "id": "K_Q",
-                "text": "Q",
-                "nextlayer": "default"
-              },
-              {
                 "id": "K_W",
                 "text": "W",
                 "nextlayer": "default"
               },
               {
-                "id": "U_0190",
-                "text": "Ɛ",
-                "nextlayer": "default"
+                "id": "K_E",
+                "text": "E",
+                "nextlayer": "default",
+                "sk": [
+                  {
+                    "id": "U_0190",
+                    "text": "Ɛ",
+                    "nextlayer": "default"
+                  },
+                  {
+                    "id": "T_NASAL_E_UP",
+                    "text": "Ɛ̃",
+                    "nextlayer": "default"
+                  }
+                ]
               },
               {
                 "id": "K_R",
@@ -221,7 +250,14 @@
               {
                 "id": "K_I",
                 "text": "I",
-                "nextlayer": "default"
+                "nextlayer": "default",
+                "sk": [
+                  {
+                    "id": "U_1ECA",
+                    "text": "Ị",
+                    "nextlayer": "default"
+                  }
+                ]
               },
               {
                 "id": "K_O",
@@ -249,8 +285,25 @@
                 "nextlayer": "default"
               },
               {
+                "id": "U_00C2",
+                "text": "Â",
+                "nextlayer": "default",
+                "sk": [
+                  {
+                    "id": "T_NASAL_A_UP",
+                    "text": "Ẫ",
+                    "nextlayer": "default"
+                  }
+                ]
+              },
+              {
                 "id": "K_S",
                 "text": "S",
+                "nextlayer": "default"
+              },
+              {
+                "id": "U_1E62",
+                "text": "Ṣ",
                 "nextlayer": "default"
               },
               {
@@ -311,18 +364,8 @@
                 "nextlayer": "default"
               },
               {
-                "id": "U_0245",
-                "text": "Ʌ",
-                "nextlayer": "default"
-              },
-              {
                 "id": "K_C",
                 "text": "C",
-                "nextlayer": "default"
-              },
-              {
-                "id": "K_V",
-                "text": "V",
                 "nextlayer": "default"
               },
               {
@@ -338,6 +381,11 @@
               {
                 "id": "K_M",
                 "text": "M",
+                "nextlayer": "default"
+              },
+              {
+                "id": "U_014A",
+                "text": "Ŋ",
                 "nextlayer": "default"
               },
               {
@@ -366,7 +414,7 @@
               },
               {
                 "id": "K_SPACE",
-                "text": "Gʌla Giichi",
+                "text": "Gâla Gichi",
                 "width": "550",
                 "sp": "0"
               },
@@ -518,7 +566,7 @@
               },
               {
                 "id": "K_SPACE",
-                "text": "Gʌla Giichi",
+                "text": "Gâla Gichi",
                 "width": "550",
                 "sp": "0"
               },
